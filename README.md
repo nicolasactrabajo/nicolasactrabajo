@@ -1,4 +1,4 @@
-### Hola, me llamo Nicolás 👋
+### Hola, me llamo Nicolás 
 
 Estudiante de Ingeniería en Informática enfocado en desarrollo Backend, procesamiento de datos con Big Data y aplicaciones impulsadas por IA. Actualmente busco mi práctica profesional para aportar en equipos de desarrollo de software o ingeniería de análisis de datos.
 
