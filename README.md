@@ -25,4 +25,4 @@ Estudiante de Ingeniería en Informática enfocado en desarrollo Backend, proces
 ### Contacto
 
 - **LinkedIn:** [www.linkedin.com/in/nicolás-muñoz-37b72b400]
-- **Correo:** [tu.correo@ejemplo.com]
+- **Correo:** [nicolasac.trabajo@gmail.com]
